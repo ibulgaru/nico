@@ -1,0 +1,39 @@
+{
+    "keyboard_name": "Vym Keyboard",
+    "url": "https://github.com/vym/vym",
+    "maintainer": "Vym Project",
+    "width": 15,
+    "height": 6,
+    "processor": "STM32F103",
+    "bootloader": "stm32-dfu",
+    "features": {
+        "bootmagic": true,
+        "command": true,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "development_board": "custom",
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"label": "Esc", "x": 0, "y": 0},
+                {"label": "F1", "x": 1, "y": 0},
+                {"label": "F2", "x": 2, "y": 0},
+                {"label": "F3", "x": 3, "y": 0},
+                {"label": "F4", "x": 4, "y": 0},
+                {"label": "F5", "x": 5, "y": 0},
+                {"label": "F6", "x": 6, "y": 0},
+                {"label": "F7", "x": 7, "y": 0},
+                {"label": "F8", "x": 8, "y": 0},
+                {"label": "F9", "x": 9, "y": 0},
+                {"label": "F10", "x": 10, "y": 0},
+                {"label": "F11", "x": 11, "y": 0},
+                {"label": "F12", "x": 12, "y": 0},
+                {"label": "PrtSc", "x": 13, "y": 0},
+                {"label": "Del", "x": 14, "y": 0}
+            ]
+        }
+    }
+}
